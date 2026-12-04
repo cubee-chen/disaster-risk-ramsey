@@ -218,7 +218,7 @@ steady state) for reported numbers, and always report a refinement check.
   (`horizon=T` for finite sums). Compare only welfare from the same β, σ,
   normalisation, horizon and initial state.
 
-## 8. Notes for member C
+## 8. Notes for member C (Jacky)
 
 * Re-solve for every parameter change (`replace` → new model → `solve`).
   Warm starts: `solve(..., initial_value=previous_solution)` if the new grid
