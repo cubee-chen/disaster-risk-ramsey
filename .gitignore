@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+!outputs/figures/.gitkeep
+!outputs/tables/.gitkeep
+*.npz
+data/raw/*
+!data/raw/.gitkeep
